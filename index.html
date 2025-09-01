@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contoh Responsive Tailwind</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+  <!-- Navbar -->
+  <nav class="flex items-center justify-between bg-blue-600 p-4 text-white">
+    <div class="text-lg font-bold">MyWebsite</div>
+    <div class="hidden md:flex space-x-6">
+      <a href="#" class="hover:text-yellow-300">Home</a>
+      <a href="#" class="hover:text-yellow-300">About</a>
+      <a href="#" class="hover:text-yellow-300">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Container -->
+  <div class="max-w-6xl mx-auto p-4 flex flex-col md:flex-row gap-6">
+    <!-- Konten -->
+    <div class="flex-1 bg-white p-6 rounded-2xl shadow">
+      <h2 class="text-xl font-bold mb-2">Artikel</h2>
+      <p class="text-gray-700">
+        Ini adalah contoh konten utama. Di laptop, konten dan sidebar tampil berdampingan.
+        Di HP, layout berubah menjadi bertumpuk agar mudah dibaca.
+      </p>
+    </div>
+
+    <!-- Sidebar -->
+    <aside class="w-full md:w-1/3 bg-gray-200 p-6 rounded-2xl shadow">
+      <h3 class="text-lg font-semibold mb-2">Sidebar</h3>
+      <p class="text-gray-700">Ini sidebar, bisa untuk menu tambahan atau iklan.</p>
+    </aside>
+  </div>
+
+</body>
+</html>
